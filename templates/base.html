@@ -9,12 +9,14 @@
     <link href="{% static 'index.css' %}" rel="stylesheet">
     <link rel="stylesheet" href="{% static '_variables.css' %}?v={% now 'U' %}">
     <link rel="stylesheet" href="{% static 'nav.css' %}"> 
+    <link rel="stylesheet" href="{% static 'categories.css' %}"> 
     <link rel="stylesheet" href="{% static 'home.css' %}?v={% now 'U' %}">
 
     {% block extra_css %} {% endblock %}
   </head>
   <body id="container">
     {% include 'partials/nav.html' %}
+    {% include 'partials/categories.html' %}
     {% block content %}
     {% endblock %}
   <script src="{% static 'js/main.js' %}" type="module"></script>

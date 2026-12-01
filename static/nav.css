@@ -3,7 +3,7 @@
   top: 0;
   /* border: solid var(--primary) 1px; */
   /* box-shadow: 0px 37px 21px -24px rgba(0,0,0,0.1); */
-  box-shadow: 0px 25px 14px -20px rgba(0,0,0,0.1);
+  box-shadow: 0px 25px 18px -20px rgba(0,0,0,0.1);
   display: flex;
   justify-content: space-between;
   /* background: blue;; */
@@ -95,10 +95,10 @@
   transform: translateY(-900px);
   height: 100vh;
   width: 100%;
-  z-index: 1;
-  /* background: blue; */
-  backdrop-filter: blur(55px);
+  background-color: rgba(0,0,0,0.5);
+  backdrop-filter: blur(85px);
   transition: 0.5s ease;
+  z-index: 1;
   
   ul {
     /* border: solid red; */
