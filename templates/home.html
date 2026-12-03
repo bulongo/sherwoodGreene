@@ -3,120 +3,21 @@
 
 {% block content  %}
   <div class="homeContainer">
+    {% include 'partials/categories.html' %}
     <h4 class="mission">
       <em>Redefining Real Estate Excellence.</em>
     </h4>
 
     <div class="images">
+      {% for house in houses %}
       <div class="image">
-        <img class="landing-img" src="{% static 'home.jpg' %}" alt="">
-        <p>Location: Kabulonga</p>
-        <p>Price: $50,060</p>
+        <img class="landing-img" src='{% get_static_prefix %}{{house.img_src}}' alt="">
+        <p>LOCATION: {{ house.location }}</p>
+        <p>PRICE: {{ house.price }}</p>
       </div>
-
-      <div class="image">
-        <img class="landing-img" src="{% static 'home.jpg' %}" alt="">
-        <p>Location: Kabulonga</p>
-        <p>Price: $50,060</p>
-      </div>
-      <div class="image">
-        <img class="landing-img" src="{% static 'home.jpg' %}" alt="">
-        <p>Location: Kabulonga</p>
-        <p>Price: $50,060</p>
-      </div>
-      <div class="image">
-        <img class="landing-img" src="{% static 'home.jpg' %}" alt="">
-        <p>Location: Kabulonga</p>
-        <p>Price: $50,060</p>
-      </div>
-      <div class="image">
-        <img class="landing-img" src="{% static 'home.jpg' %}" alt="">
-        <p>Location: Kabulonga</p>
-        <p>Price: $50,060</p>
-      </div>
-      <div class="image">
-        <img class="landing-img" src="{% static 'home.jpg' %}" alt="">
-        <p>Location: Kabulonga</p>
-        <p>Price: $50,060</p>
-      </div>
-      <div class="image">
-        <img class="landing-img" src="{% static 'home.jpg' %}" alt="">
-        <p>Location: Kabulonga</p>
-        <p>Price: $50,060</p>
-      </div>
-      <div class="image">
-        <img class="landing-img" src="{% static 'home.jpg' %}" alt="">
-        <p>Location: Kabulonga</p>
-        <p>Price: $50,060</p>
-      </div>
-      <div class="image">
-        <img class="landing-img" src="{% static 'home.jpg' %}" alt="">
-        <p>Location: Kabulonga</p>
-        <p>Price: $50,060</p>
-      </div>
-      <div class="image">
-        <img class="landing-img" src="{% static 'home.jpg' %}" alt="">
-        <p>Location: Kabulonga</p>
-        <p>Price: $50,060</p>
-      </div>
-      <div class="image">
-        <img class="landing-img" src="{% static 'home.jpg' %}" alt="">
-        <p>Location: Kabulonga</p>
-        <p>Price: $50,060</p>
-      </div>
-      <div class="image">
-        <img class="landing-img" src="{% static 'home.jpg' %}" alt="">
-        <p>Location: Kabulonga</p>
-        <p>Price: $50,060</p>
-      </div>
-      <div class="image">
-        <img class="landing-img" src="{% static 'home.jpg' %}" alt="">
-        <p>Location: Kabulonga</p>
-        <p>Price: $50,060</p>
-      </div>
-      <div class="image">
-        <img class="landing-img" src="{% static 'home.jpg' %}" alt="">
-        <p>Location: Kabulonga</p>
-        <p>Price: $50,060</p>
-      </div>
-      <div class="image">
-        <img class="landing-img" src="{% static 'home.jpg' %}" alt="">
-        <p>Location: Kabulonga</p>
-        <p>Price: $50,060</p>
-      </div>
-      <div class="image">
-        <img class="landing-img" src="{% static 'home.jpg' %}" alt="">
-        <p>Location: Kabulonga</p>
-        <p>Price: $50,060</p>
-      </div>
-      <div class="image">
-        <img class="landing-img" src="{% static 'home.jpg' %}" alt="">
-        <p>Location: Kabulonga</p>
-        <p>Price: $50,060</p>
-      </div>
-      <div class="image">
-        <img class="landing-img" src="{% static 'home.jpg' %}" alt="">
-        <p>Location: Kabulonga</p>
-        <p>Price: $50,060</p>
-      </div>
-      <div class="image">
-        <img class="landing-img" src="{% static 'home.jpg' %}" alt="">
-        <p>Location: Kabulonga</p>
-        <p>Price: $50,060</p>
-      </div>
-      <div class="image">
-        <img class="landing-img" src="{% static 'home.jpg' %}" alt="">
-        <p>Location: Kabulonga</p>
-        <p>Price: $50,060</p>
-      </div>
-      <div class="image">
-        <img class="landing-img" src="{% static 'home.jpg' %}" alt="">
-        <p>Location: Kabulonga</p>
-        <p>Price: $50,060</p>
-      </div>
-
-
+      {% endfor %}
     </div>
 
   </div>
 {% endblock %}
+

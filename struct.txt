@@ -1,0 +1,73 @@
+.
+├── 2
+├── config
+│   ├── asgi.py
+│   ├── __init__.py
+│   ├── __pycache__
+│   │   ├── __init__.cpython-313.pyc
+│   │   ├── __init__.cpython-314.pyc
+│   │   ├── settings.cpython-313.pyc
+│   │   ├── settings.cpython-314.pyc
+│   │   ├── urls.cpython-313.pyc
+│   │   ├── urls.cpython-314.pyc
+│   │   ├── wsgi.cpython-313.pyc
+│   │   └── wsgi.cpython-314.pyc
+│   ├── settings.py
+│   ├── urls.py
+│   └── wsgi.py
+├── db.sqlite3
+├── manage.py
+├── pages
+│   ├── admin.py
+│   ├── apps.py
+│   ├── data
+│   │   └── properties.json
+│   ├── __init__.py
+│   ├── migrations
+│   │   ├── __init__.py
+│   │   └── __pycache__
+│   │       ├── __init__.cpython-313.pyc
+│   │       └── __init__.cpython-314.pyc
+│   ├── models.py
+│   ├── __pycache__
+│   │   ├── admin.cpython-313.pyc
+│   │   ├── admin.cpython-314.pyc
+│   │   ├── apps.cpython-313.pyc
+│   │   ├── apps.cpython-314.pyc
+│   │   ├── __init__.cpython-313.pyc
+│   │   ├── __init__.cpython-314.pyc
+│   │   ├── models.cpython-313.pyc
+│   │   ├── models.cpython-314.pyc
+│   │   ├── urls.cpython-313.pyc
+│   │   ├── urls.cpython-314.pyc
+│   │   ├── views.cpython-313.pyc
+│   │   └── views.cpython-314.pyc
+│   ├── tests.py
+│   ├── urls.py
+│   └── views.py
+├── pyproject.toml
+├── static
+│   ├── categories.css
+│   ├── home.css
+│   ├── home.jpg
+│   ├── images
+│   │   ├── bwinjimfumu.jpg
+│   │   └── Rhodes.jpeg
+│   ├── index.css
+│   ├── js
+│   │   ├── components
+│   │   │   └── burger.js
+│   │   ├── global.js
+│   │   └── main.js
+│   ├── nav.css
+│   └── _variables.css
+├── struct.txt
+├── templates
+│   ├── base.html
+│   ├── home.html
+│   └── partials
+│       ├── categories.html
+│       └── nav.html
+└── uv.lock
+
+14 directories, 57 files

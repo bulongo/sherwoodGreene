@@ -18,6 +18,10 @@
       align-items: center;
       /* background: green; */
 
+      img {
+        width: 100%;
+      }
+
       p {
         /* border: solid green; */
         width: 100%;

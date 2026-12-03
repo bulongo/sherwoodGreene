@@ -1,0 +1,184 @@
+[
+    {
+        "city": "Lusaka",
+        "catalog": "Auctions",
+        "location": "Off Los Boulevard road , Longacres",
+        "type": "Commercial",
+        "style": "Office",
+        "price": "US$17.00",
+        "ref_no": "SGLKJM284ELEGANT",
+        "img_src": "images/bwinjimfumu.jpg"
+    },
+    {
+        "city": "Lusaka",
+        "catalog": "To Rent",
+        "location": "off Bwinjimfumu, Rhodes Park",
+        "type": "Residential",
+        "style": "Apartment",
+        "price": "US$1,000.00",
+        "ref_no": "SGLKJM285C",
+        "img_src": "images/Rhodes.jpeg"
+    },
+    {
+        "city": "Kitwe",
+        "catalog": "To Rent",
+        "location": "off Mufuchani Bridge, Mufuchani",
+        "type": "Residential",
+        "style": "House",
+        "price": "US$1,500.00",
+        "ref_no": "SGKTDM029F"
+    },
+    {
+        "city": "Kitwe",
+        "catalog": "To Rent",
+        "location": "Along Kantanta Street, Nkana East",
+        "type": "Commercial",
+        "style": "Office",
+        "price": "KR13,000.00",
+        "ref_no": "SGKTCB050C"
+    },
+    {
+        "city": "Ndola",
+        "catalog": "For Sale",
+        "location": "Ndola Mufulira Road , Mitengo",
+        "type": "Residential",
+        "style": "Land/Plot",
+        "price": "KR1,650,000.00",
+        "ref_no": "SGNDNL00339000"
+    },
+    {
+        "city": "Ndola",
+        "catalog": "For Sale",
+        "location": "Northrise, Ndola , Northrise",
+        "type": "Residential",
+        "style": "House",
+        "price": "KR3,800,000.00",
+        "ref_no": "SGNDNL00344"
+    },
+    {
+        "city": "Lusaka",
+        "catalog": "To Rent",
+        "location": "Sunningdale Kabulonga , Kabulonga",
+        "type": "Residential",
+        "style": "House",
+        "price": "US$2,500.00",
+        "ref_no": "SGLKJM282BEAUTIFUL"
+    },
+    {
+        "city": "Lusaka",
+        "catalog": "For Sale",
+        "location": "Leopards Hill Road, New Kasama",
+        "type": "Residential",
+        "style": "Land/Plot",
+        "price": "KR1,600,000.00",
+        "ref_no": "SGLKKH009RESIDENTIAL"
+    },
+    {
+        "city": "Lusaka",
+        "catalog": "To Rent",
+        "location": "Addis Ababa, Rhodes Park",
+        "type": "Commercial",
+        "style": "Office",
+        "price": "KR60,000.00",
+        "ref_no": "SGLKJM281SPACIOUS"
+    },
+    {
+        "city": "Kitwe",
+        "catalog": "To Rent",
+        "location": "Independence Avenue, Parklands",
+        "type": "Residential",
+        "style": "Flat",
+        "price": "KR4,500.00",
+        "ref_no": "SGLKJM124NEAT"
+    },
+    {
+        "city": "Kitwe",
+        "catalog": "To Rent",
+        "location": "Along Almalik Street, Riverside",
+        "type": "Residential",
+        "style": "House",
+        "price": "KR9,000.00",
+        "ref_no": "SGKTCB0513"
+    },
+    {
+        "city": "Lusaka",
+        "catalog": "For Sale",
+        "location": "Busuma, Sunningdale",
+        "type": "Residential",
+        "style": "House",
+        "price": "US$460,000.00",
+        "ref_no": "SGLKJM283GREAT"
+    },
+    {
+        "city": "Kitwe",
+        "catalog": "To Rent",
+        "location": "Kitwe West, Kitwe West",
+        "type": "Residential",
+        "style": "Flat",
+        "price": "KR2,500.00",
+        "ref_no": "SGKTCB0152"
+    },
+    {
+        "city": "Lusaka",
+        "catalog": "For Sale",
+        "location": "chindo road, Kabulonga",
+        "type": "Commercial",
+        "style": "House",
+        "price": "US$650,000.00",
+        "ref_no": "SGLKKH008PRIME"
+    },
+    {
+        "city": "Kitwe",
+        "catalog": "For Sale",
+        "location": "3rd street, Nkana West",
+        "type": "Commercial",
+        "style": "House",
+        "price": "KR1,780,000.00",
+        "ref_no": "SGLKKH005THREE"
+    },
+    {
+        "city": "Kapiri Mposhi",
+        "catalog": "For Sale",
+        "location": "Great North Road-frontage , Kapiri Mposhi",
+        "type": "Commercial",
+        "style": "Land/Plot",
+        "price": "KR4,500,000.00",
+        "ref_no": "SGLKPM354PRIME"
+    },
+    {
+        "city": "Lusaka",
+        "catalog": "To Rent",
+        "location": "Chipushi Road, Sunningdale",
+        "type": "Residential",
+        "style": "House",
+        "price": "US$2,500.00",
+        "ref_no": "SGLKPM353CHARMING"
+    },
+    {
+        "city": "Lusaka",
+        "catalog": "For Sale",
+        "location": "Off Leopard Hill Road, New Kasama",
+        "type": "Residential",
+        "style": "Land/Plot",
+        "price": "KR280,000.00",
+        "ref_no": "SGLKKH001LAND"
+    },
+    {
+        "city": "Kitwe",
+        "catalog": "For Sale",
+        "location": "Near Choppies Kalulushi Road, Kitwe West",
+        "type": "Residential",
+        "style": "Land/Plot",
+        "price": "KR1,500,000.00",
+        "ref_no": "SGKTLC005P"
+    },
+    {
+        "city": "Lusaka",
+        "catalog": "For Sale",
+        "location": "Ibex, Meanwood",
+        "type": "Residential",
+        "style": "House",
+        "price": "KR3,800,000.00",
+        "ref_no": "SGLKPM3524"
+    }
+]
